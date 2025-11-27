@@ -1,0 +1,8 @@
+C:\Users\tanulo\source\repos\csizmadia.adam.f\csizmadia.adam.f\bin\Debug\csizmadia.adam.f.exe.config
+C:\Users\tanulo\source\repos\csizmadia.adam.f\csizmadia.adam.f\bin\Debug\csizmadia.adam.f.exe
+C:\Users\tanulo\source\repos\csizmadia.adam.f\csizmadia.adam.f\bin\Debug\csizmadia.adam.f.pdb
+C:\Users\tanulo\source\repos\csizmadia.adam.f\csizmadia.adam.f\obj\Debug\csizmadia.adam.f.csproj.AssemblyReference.cache
+C:\Users\tanulo\source\repos\csizmadia.adam.f\csizmadia.adam.f\obj\Debug\csizmadia.adam.f.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\source\repos\csizmadia.adam.f\csizmadia.adam.f\obj\Debug\csizmadia.adam.f.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\csizmadia.adam.f\csizmadia.adam.f\obj\Debug\csizmadia.adam.f.exe
+C:\Users\tanulo\source\repos\csizmadia.adam.f\csizmadia.adam.f\obj\Debug\csizmadia.adam.f.pdb
